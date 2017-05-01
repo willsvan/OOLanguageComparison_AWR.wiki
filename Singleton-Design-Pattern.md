@@ -1,5 +1,5 @@
-# Swift
+# Singletons in Swift
 blah blah blah
 
-# Golang
+# Singletons in Golang
 blah blah blah
