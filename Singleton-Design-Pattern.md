@@ -1,7 +1,5 @@
 # Swift
-
-## blah blah blah
+blah blah blah
 
 # Golang
-
-## blah blah blah
+blah blah blah
