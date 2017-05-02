@@ -1,0 +1,19 @@
+# Classes in Swift
+
+The Swift programming language allows programmers to create both structs and classes. Class and struct declarations are created using the "class" and "struct" keywords respectively and simply including the appropriate data types and functions. To following code is an example declaring a dog class in Swift:
+
+To create an instance of a class in Swift users should use the "let" keyword followed by the name of the instance: 
+
+Swift does not have constructors per say, but instead has initializers. Initializers take a set of parameters which are then assigned to members of the struct. The following code is an example of using initializers to initialize the dog class:
+
+To de-initialize a class in Swift, users should use the deint keyword followed by a set of curly braces. Inside the curly braces users can then define the procedure for initializing the class. De-initializing a class is not necessary in Swift since the Automatic Reference Counter will automatically free up any allocated memory when the number of references to a class drops to zero. The following code shows the implementation of deint in the dog class:
+
+# Classes in Go
+
+The Go programming language also allows programmers to create structs and classes. The Go language does not require explicit class definitions like Java. In place of explicit declarations, classes are implicitly defined by creating a set of methods which act on a specified type such as a struct or other user-defined data type. The following is an example of creating a dog class in the Go language:
+
+To create an instance of the dog class in the Go language users should use the following syntax:
+
+The Go language does not support constructors, but users can use a constructor like factory design pattern achieve much the same effect. The following is an example of using the factory design pattern to initialize an instance of a dog class:
+
+The Go language does not provide a method for de-initializing or deconstructing a class since memory management if handled automatically for the user by the garbage collector.
