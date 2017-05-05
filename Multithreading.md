@@ -4,4 +4,27 @@ The Swift language allows users to implement multithreading with the use of Gran
 
 # Multithreading in Go
 
-The Swift language allows users to implement multithreading with Goroutines. 
+The Go language does not support threads like many other languages such as Swift, Java, and C/C++. Instead, Go offers Goroutines, which are a sort of lightweight abstraction of threads. Goroutines require minimal system resources in terms of memory. Upon creation, a single Goroutine will take up 2kB of stack space which can grow by allocating heap storage. This is significantly cheaper than the cost of launching threads which usually take up ~1Mb of space upon creation. This allows Go to easily spawn thousands of Goroutines simultaneously without significant performance impact. The following is an example of spawning two Goroutines which both count to 100 and stop:
+
+```go
+package main
+
+import "fmt"
+
+func displayIteration(threadName string) {
+        for i := 0; i <= 100; i++ {
+                fmt.Println(threadName, ":", i)
+        }
+}
+
+func main() {
+        fmt.Println("Starting Goroutines:")
+
+        go displayIteration("Goroutine 1")
+        go displayIteration("Goroutine 2")
+
+        var input string
+        fmt.Scanln(&input)
+        fmt.Println("Done")
+} 
+```
