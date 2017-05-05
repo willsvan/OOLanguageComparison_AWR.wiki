@@ -80,4 +80,4 @@ func doSomthing() -> Data? {
 
 # Errors and Exception Handling in Go
 
-The Go language does not implement error or exception handling in the traditional sense. Instead, Go allows programmers to include multiple return values for a function. This functionality allows a programmer to return error codes or messages that can be displayed to the user or propagated to other functions so that they behave appropriately in the event of an error.  
+The Go language takes a rather simplistic approach to error handling and exceptions. Instead of try catch blocks, Go allows programmers to include multiple return values for a function. This functionality allows a programmer to return error codes or messages that can be displayed to the user or propagated to other functions so that they behave appropriately in the event of an error. Convention dictates that errors should be the last return value and have the type error, which is a built in interface. If the value in the error return position is `nil` it indicates that no error has occurred. Users can create their own custom error types by implementing the `Error()` method on them. 
