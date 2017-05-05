@@ -80,4 +80,30 @@ func doSomthing() -> Data? {
 
 # Errors and Exception Handling in Go
 
-The Go language takes a rather simplistic approach to error handling and exceptions. Instead of try catch blocks, Go allows programmers to include multiple return values for a function. This functionality allows a programmer to return error codes or messages that can be displayed to the user or propagated to other functions so that they behave appropriately in the event of an error. Convention dictates that errors should be the last return value and have the type error, which is a built in interface. If the value in the error return position is `nil` it indicates that no error has occurred. Users can create their own custom error types by implementing the `Error()` method on them. 
+The Go language takes a rather simplistic approach to error handling and exceptions. Instead of try catch blocks, Go allows programmers to include multiple return values for a function. This functionality allows a programmer to return error codes or messages that can be displayed to the user or propagated to other functions so that they behave appropriately in the event of an error. Convention dictates that errors should be the last return value and have the type error, which is a built in interface. If the value in the error return position is `nil` it indicates that no error has occurred. Users can create their own custom error types by implementing the `Error()` method on them. The following code is an example of a custom error type with the `Error()` method implemented:
+
+```go
+// Function that returns a default Go error 
+func normalErrorFunc(num int) (int, error) {
+        if arg < 0 {
+                return -1, errors.New("Must supply a non-negative number")
+        }
+        return num, nil
+}
+// Custom error type
+type numError struct {
+        num int
+        msg string
+}
+// Error() method must be implemented on custom error types
+func (e *numError) Error() string {
+        return fmt.Sprintf("%d - %s", e.num, e.msg)
+}
+
+func customErrorFunc(num int) (int, error) {
+        if num < 0 {
+                return -1, &numError{arg, "Negative number supplied"}
+        }
+        return num, nil
+}
+```
