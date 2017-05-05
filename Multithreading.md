@@ -61,4 +61,31 @@ func main() {
 } 
 ```
 
-Go also offers "channels" which are analogous to pipes in C. Channels offer a way to communicate with Goroutines by sending values to and from them. A channel can be created like such `variableName := make(chan datatype)`
+Go also offers "channels" which are analogous to pipes in C. Channels offer a way to communicate with Goroutines by sending values to and from them. A channel can be created like such `variableName := make(chan datatype)`. To send data from a variable to a channel you would use `ch <- v` and to receive data from a channel and assign it to a variable you would use `v := <-ch`. The following is an example of using channels in Go to sum the members of an array:
+
+```go 
+
+package main
+
+import "fmt"
+
+func sum(s []int, c chan int) {
+	sum := 0
+	for _, v := range s {
+		sum += v
+	}
+	c <- sum // send sum to c
+}
+
+func main() {
+	s := []int{7, 2, 8, -9, 4, 0}
+
+	c := make(chan int)
+	go sum(s[:len(s)/2], c)
+	go sum(s[len(s)/2:], c)
+	x, y := <-c, <-c // receive from c
+
+	fmt.Println(x, y, x+y)
+}
+
+```
