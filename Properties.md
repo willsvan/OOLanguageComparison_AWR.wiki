@@ -9,7 +9,50 @@ class Dog {
     var _age : Int = 0
     var age :  Int {
         get {
-            return _age / 2
+            return _age
+        }
+        set (newAge) {
+            if newAge >= 0 {
+                _age = newAge
+            }
+            else {
+                print("Error: Age cannot be less than zero")
+            }
+        }
+    }
+    
+    init(name:String, breed:String, age: Int) {
+        self.name = name
+        self.breed = breed
+        self.age = age
+    }
+}
+
+let myDog = Dog(name: "Sherman", breed: "Lab", age: 10)
+
+// Get is triggered for age in the Dog class
+print("\(myDog.name) is a \(myDog.age) year old \(myDog.breed)")
+
+// Set is triggered for age in the class
+myDog.age = 11;
+
+// Get is triggered for age in the Dog class
+print("\(myDog.name) is now \(myDog.age) years old")
+```
+Expected Output:
+"Sherman is a 10 year old Lab"
+"Sherman is now 11 years old"
+
+Swift allows for computed properties using the "get" and "set" keywords to dynamically computed a properties value. Modifying the previous code we use "get" and "set" to create a computed property:
+
+```swift
+class Dog {
+    var name : String
+    var breed : String
+    var _age : Int = 0
+    var age :  Int {
+        get { // Modified to compute the dog's age in "human" years
+            return _age * 7
         }
         set (newAge) {
             if newAge >= 0 {
@@ -39,8 +82,6 @@ myDog.age = 12;
 // Get is triggered for age in the Dog class
 print("\(myDog.name) is now \(myDog.age) years old")
 ```
-
-Swift allows for computed properties using the "get" and "set" keywords to dynamically computed a properties value.  
 
 # Properties in Go
 
