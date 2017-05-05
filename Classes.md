@@ -43,6 +43,14 @@ To de-initialize a class in Swift, users should use the deint keyword followed b
 
 The Go programming language also allows programmers to create structs and classes. The Go language does not require explicit class definitions like Java. In place of explicit declarations, classes are implicitly defined by creating a set of methods which act on a specified type such as a struct or other user-defined data type. The following is an example of creating a dog class in the Go language:
 
+```go
+type Dog struct {
+        name string;
+        breed string;
+        age int;
+}
+```
+
 To create an instance of the dog class in the Go language users should use the following syntax:
 
 The Go language does not support constructors, but users can use a constructor like factory design pattern achieve much the same effect. The following is an example of using the factory design pattern to initialize an instance of a dog class:
