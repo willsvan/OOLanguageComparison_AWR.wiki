@@ -1,6 +1,8 @@
 # Unique Features of the Swift Language
 
-The Swift programming language was created by Apple as a general purpose, multi-paradigm, compiled, programming language. Swift runs on a wide range of Apple products as well as Linux, and is capable of running C, C++, and Objective-C to all be run within a single program. Swift 
+The Swift programming language was created by Apple as a general purpose, multi-paradigm, compiled, programming language. Swift runs on a wide range of Apple products as well as Linux, and is capable of running C, C++, and Objective-C to all be run within a single program. Swift provides a high level abstraction of these lower level languages and does away with much of the code developers would usually have to write when developing applications. while still allowing programmers to use lower level functionality if need be. Swift handles a lot of work behind the scenes, which can be seen in things like Grand Central Dispatch which abstracts the the execution of threads with queues that ready tasks for execution by threads automatically. The language sacrifices some of the verbose language of Objective-C for this but requires a lot less code to do some more complex tasks.
+
+Swift also provides support for optionals which act as a sort of wrapper type for most any type in the language. Optionals can help programmers to avoid nil pointer dereferences which is handy in many applications. Functions and closures in are also treated as first-class types. 
 
 # Unique Features of the Go Language
 
