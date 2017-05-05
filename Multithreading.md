@@ -4,9 +4,7 @@ The Swift language allows users to implement multithreading with the use of Gran
 1. ``` OperationQueue ``` which takes a set of ``` Operation ``` objects
 1. ``` DispatchQueue ``` which manages the execution of work items
 
-
-
-Below is a program for executing two threads using an operation queue to dispatch the threads:
+To use an ``` OperationQueue ``` users can use ``` addOperation(Operation) ``` to queue an ```Operation``` object for execution. Below is a program for executing two threads using an operation queue to dispatch the threads:
 
 ```swift
 import Cocoa
