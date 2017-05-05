@@ -1,6 +1,13 @@
 # Errors and Exception Handling in Swift
-The Swift programing language implements error and exception handling much in the same way that languages like Java do. Programmers can use traditional try catch blocks to handle exceptions. Programmers can also use the "throws" keyword to return an error value that conforms to Swift's Error protocol.
+The Swift programing language includes server ways of handling errors and exceptions. Swift provides the `Error` protocol for users to represent errors. The `Error` protocol is an empty protocol which allows users can use with enumerations to model error conditions. An `Error` enumeration might look something like this:
 
+```swift
+enum ListOfErrors: Error {
+    case someError
+    case someErrorWithParams(num: Int)
+    case anotherError
+}
+```
 
 # Errors and Exception Handling in Go
 
