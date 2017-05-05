@@ -2,11 +2,27 @@
 The Swift programing language includes server ways of handling errors and exceptions. Swift provides the `Error` protocol for users to represent errors. The `Error` protocol is an empty protocol which allows users can use with enumerations to model error conditions. An `Error` enumeration might look something like this:
 
 ```swift
-enum ListOfErrors: Error {
+enum PossibleErrors: Error {
     case someError
     case someErrorWithParams(num: Int)
     case anotherError
 }
+```
+
+Swift also allows users to throw errors using the `throw` keyword. Users can throw an error like this:
+
+```swift
+throw PossibleErrors.someErrorWithParams(num: 2)
+```
+
+Users can also propagate errors by using the `throws` keyword to indicate that a function, method, or initializer is capable of throwing an error. The `throws` keyword should be placed in the declaration following the parameters and before the `->`. Example of a function that can and cannot throw errors:
+
+```swift
+// Function that cannot throw an error
+func myFunction() -> String
+
+// Function that can throw an error
+func myErrorThrowingFunction() throws -> String
 ```
 
 # Errors and Exception Handling in Go
