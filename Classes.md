@@ -51,8 +51,22 @@ type Dog struct {
 }
 ```
 
+The Go language does not support constructors, but users can use a constructor like factory design pattern achieve much the same effect. The following is an example of using the factory design pattern to initialize an instance of a dog class:
+
+```go
+func NewDog(name string, breed string, age int) Dog {
+        d := new(Dog)
+        d.name = name
+        d.breed = breed
+        d.age = age
+        return *d
+}
+```
+
 To create an instance of the dog class in the Go language users should use the following syntax:
 
-The Go language does not support constructors, but users can use a constructor like factory design pattern achieve much the same effect. The following is an example of using the factory design pattern to initialize an instance of a dog class:
+```go
+myDog := NewDog("Sherman", "Lab", 10)
+```
 
 The Go language does not provide a method for de-initializing or deconstructing a class since memory management if handled automatically for the user by the garbage collector.
