@@ -99,7 +99,7 @@ type numError struct {
 func (e *numError) Error() string {
         return fmt.Sprintf("%d - %s", e.num, e.msg)
 }
-
+// Function that returns our custom numError type
 func customErrorFunc(num int) (int, error) {
         if num < 0 {
                 return -1, &numError{arg, "Negative number supplied"}
