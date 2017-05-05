@@ -91,4 +91,76 @@ Expected Output:
 
 The Go language does not provide getters and setters by default, users must implement them on their own. The following shows how to implement getter and setter methods in Go:
 
-The Go language 
+```go
+
+import "fmt"
+
+type Dog struct {
+        name string;
+        breed string;
+        age int;
+}
+
+func NewDog(name string, breed string, age int) Dog {
+        d := new(Dog)
+        d.name = name
+        d.breed = breed
+        d.age = age
+        return *d
+}
+
+func (d Dog) GetDogAge() int {
+        return d.age
+}
+
+func (d *Dog) SetDogAge(age int) {
+        d.age = age
+}
+
+func main() {
+        myDog := NewDog("Sherman", "Lab", 10)
+        myDog.SetDogAge(11)
+        age := myDog.GetDogAge()
+        fmt.Println(age)
+}
+```
+
+The Go language allows for users to create computed properties by modifying the code for the getters and setters like so:
+
+```go
+
+
+
+package main
+
+import "fmt"
+
+type Dog struct {
+        name string;
+        breed string;
+        age int;
+}
+
+func NewDog(name string, breed string, age int) Dog {
+        d := new(Dog)
+        d.name = name
+        d.breed = breed
+        d.age = age
+        return *d
+}
+
+func (d Dog) GetHumanYears() int {
+        return d.age * 7
+}
+
+func (d *Dog) SetDogAge(age int) {
+        d.age = age
+}
+
+func main() {
+        myDog := NewDog("Sherman", "Lab", 10)
+        myDog.SetDogAge(11)
+        age := myDog.GetHumanYears()
+        fmt.Println(age)
+}
+```
