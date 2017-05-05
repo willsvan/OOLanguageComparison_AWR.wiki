@@ -38,6 +38,37 @@ do {
 }
 ```
 
+The following code is an example of a program that handles errors using the `do-catch` structure:
+
+```swift
+enum TeslaError: Error {
+    case lostGPS
+    case lowBattery
+}
+
+var lostGPS: Bool = true
+var lowBattery: Bool = false
+
+func autoDriveTesla() {
+    if lostGPS {
+        print("I'm lost, bruh. Hold me tight")
+        // A lot more code
+    }
+    if lowBattery {
+        print("HURRY! 💀")
+        // Loads of code 
+    }
+}
+
+do {
+    try autoDriveTesla()
+} catch TeslaError.lostGPS {
+    print("Bruh, I'm lost. Hold me tight")
+} catch TeslaError.lowBattery {
+    print("HURRY! 💀")
+}
+```
+
 # Errors and Exception Handling in Go
 
 The Go language does not implement error or exception handling in the traditional sense. Instead, Go allows programmers to include multiple return values for a function. This functionality allows a programmer to return error codes or messages that can be displayed to the user or propagated to other functions so that they behave appropriately in the event of an error.  
