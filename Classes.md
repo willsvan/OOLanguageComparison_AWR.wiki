@@ -9,6 +9,19 @@ class Dog {
     var breed: String
     var age: Int
     
+    ...
+}
+```
+
+Swift does not have constructors per say, but instead has initializers. Initializers take a set of parameters which are then assigned to members of the struct. The following code is an example of using initializers to initialize the dog class:
+
+```swift
+class Dog {
+    var name : String
+    var breed : String
+    var age: Int
+    
+    // This is a a Swift initializer
     init(name:String, breed:String, age: Int) {
         self.name = name
         self.breed = breed
@@ -20,11 +33,9 @@ class Dog {
 To create an instance of a class in Swift users should use the "let" keyword followed by the name of the instance: 
 
 ```swift
-// Create an instance of the Dog class
+// Create an instance of the Dog class from the initializer
 let myDog = Dog(name: "Sherman", breed: "Lab", age: 10)
 ```
-
-Swift does not have constructors per say, but instead has initializers. Initializers take a set of parameters which are then assigned to members of the struct. The following code is an example of using initializers to initialize the dog class:
 
 To de-initialize a class in Swift, users should use the deint keyword followed by a set of curly braces. Inside the curly braces users can then define the procedure for initializing the class. De-initializing a class is not necessary in Swift since the Automatic Reference Counter will automatically free up any allocated memory when the number of references to a class drops to zero. The following code shows the implementation of deint in the dog class:
 
