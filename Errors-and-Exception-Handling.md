@@ -69,6 +69,15 @@ do {
 }
 ```
 
+Finally, Swift allows users to convert errors to optional values. `try?` can be used to evaluate an expression and determine if an error has been thrown. If an error is thrown when `try?` is evaluated, then the expression will evaluate to `nil`. An example of a function that uses `try?` might look like this:
+
+```swift
+func doSomthing() -> Data? {
+    if let data = try? getData() {return data }
+    return nil
+}
+```
+
 # Errors and Exception Handling in Go
 
 The Go language does not implement error or exception handling in the traditional sense. Instead, Go allows programmers to include multiple return values for a function. This functionality allows a programmer to return error codes or messages that can be displayed to the user or propagated to other functions so that they behave appropriately in the event of an error.  
