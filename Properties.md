@@ -40,8 +40,8 @@ myDog.age = 11;
 print("\(myDog.name) is now \(myDog.age) years old")
 ```
 Expected Output:
-"Sherman is a 10 year old Lab"
-"Sherman is now 11 years old"
+1. "Sherman is a 10 year old Lab"
+1. "Sherman is now 11 years old"
 
 Swift allows for computed properties using the "get" and "set" keywords to dynamically computed a properties value. Modifying the previous code we use "get" and "set" to create a computed property:
 
@@ -74,14 +74,18 @@ class Dog {
 let myDog = Dog(name: "Sherman", breed: "Lab", age: 10)
 
 // Get is triggered for age in the Dog class
-print("\(myDog.name) is a \(myDog.age) year old \(myDog.breed)")
+print("\(myDog.name) is a \(myDog.age) years old in human years")
 
 // Set is triggered for age in the class
-myDog.age = 12;
+myDog.age = 11;
 
 // Get is triggered for age in the Dog class
-print("\(myDog.name) is now \(myDog.age) years old")
+print("\(myDog.name) is now \(myDog.age) human years old")
 ```
+
+Expected Output:
+1. "Sherman is a 70 years old in human years"
+1. "Sherman is now 77 human years old"
 
 # Properties in Go
 
