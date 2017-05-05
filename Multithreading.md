@@ -60,3 +60,5 @@ func main() {
         fmt.Println("Done")
 } 
 ```
+
+Go also offers "channels" which are analogous to pipes in C. Channels offer a way to communicate with Goroutines by sending values to and from them. A channel can be created like such `variableName := make(chan datatype)`
