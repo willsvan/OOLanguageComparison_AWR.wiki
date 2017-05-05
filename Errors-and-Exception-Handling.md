@@ -25,6 +25,19 @@ func myFunction() -> String
 func myErrorThrowingFunction() throws -> String
 ```
 
+More advanced and graceful error handling can be achieved with the use of try catch blocks. The `do-catch` statement is particularly useful for catching errors and appropriately handling any errors. A `do-catch` will be structured like this:
+
+```swift
+do {
+    try expression
+    statements
+} catch error1 {
+    statements
+} catch error2 where condition {
+    statements
+}
+```
+
 # Errors and Exception Handling in Go
 
 The Go language does not implement error or exception handling in the traditional sense. Instead, Go allows programmers to include multiple return values for a function. This functionality allows a programmer to return error codes or messages that can be displayed to the user or propagated to other functions so that they behave appropriately in the event of an error.  
