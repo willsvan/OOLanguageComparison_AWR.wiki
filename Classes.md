@@ -1,9 +1,25 @@
 # Classes in Swift
 
 The Swift programming language allows programmers to create both structs and classes. Class and struct declarations are created using the "class" and "struct" keywords respectively and simply including the appropriate data types and functions. To following code is an example declaring a dog class in Swift:
-
+'''swift
+class Dog {
+    // Class fields
+    var name: String
+    var breed: String
+    var age: Int
+    
+    init(name:String, breed:String, age: Int) {
+        self.name = name
+        self.breed = breed
+        self.age = age
+    }
+}
+'''
 To create an instance of a class in Swift users should use the "let" keyword followed by the name of the instance: 
-
+'''swift
+// Create an instance of the Dog class
+let myDog = Dog(name: "Sherman", breed: "Lab", age: 10)
+'''
 Swift does not have constructors per say, but instead has initializers. Initializers take a set of parameters which are then assigned to members of the struct. The following code is an example of using initializers to initialize the dog class:
 
 To de-initialize a class in Swift, users should use the deint keyword followed by a set of curly braces. Inside the curly braces users can then define the procedure for initializing the class. De-initializing a class is not necessary in Swift since the Automatic Reference Counter will automatically free up any allocated memory when the number of references to a class drops to zero. The following code shows the implementation of deint in the dog class:
