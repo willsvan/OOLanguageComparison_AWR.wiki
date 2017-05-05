@@ -1,10 +1,9 @@
 # Multithreading in Swift
 
-The Swift language allows users to implement multithreading with the use of Grand Central Dispatch (GCD) API. The GCD API. Swift provides users with several different types of queues for executing code as threads. Swift has shifted away from conventional threads in favor of asynchronous functions. GCD moves much of the code typically written for managing down to the system level, providing a higher level abstraction. Some examples of the different queues provided in Swift are:
-1. Dispatch Queues
-1. Operation Queues
-1. Serial Queues
-1. fewf
+The Swift language allows users to implement multithreading with the use of Grand Central Dispatch (GCD) API.  Swift has shifted away from conventional threads in favor of asynchronous functions. GCD moves much of the code typically written for managing down to the system level, providing a higher level abstraction. Swift provides users with several different types of queues for executing code as threads. Two types of queues provided in Swift are:
+1. ```swift Dispatch Queues```
+1. ```swift Operation Queues```
+
 
 Below is a program for executing two threads using an operation queue to dispatch the threads:
 
