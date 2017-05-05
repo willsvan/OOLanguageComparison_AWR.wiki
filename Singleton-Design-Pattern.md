@@ -1,10 +1,11 @@
 # Singletons in Swift
-The Swift programming language allows for implementation of the singleton design pattern. In Swift singletons can be lazily instantiated. According to Apple, the lazy initialization of a global variable is run the first that global variable is accessed and is launched as `dispatch_once` to ensure atomic initialization. A singleton can be lazily instantiated by creating a global variable with private initializer. The following code is the easiest way to create and lazily instantiate a singleton in Swift: 
+The Swift programming language allows for implementation of the singleton design pattern. In Swift, singletons can be lazily or eagerly instantiated. According to Apple, the lazy initialization of a global variable is run the first time that global variable is accessed and is launched as `dispatch_once` to ensure atomic initialization. A singleton can be lazily instantiated by creating a global variable with private initializer. The following code is the easiest way to create and lazily instantiate a singleton in Swift: 
 
 ```swift
 class Singleton {
     static let sharedInstance = Singleton()
     private init() {} // Marking init private launches as dispatch_once
+    ...
 }
 
 private var Singleton: Singleton
