@@ -106,4 +106,13 @@ func customErrorFunc(num int) (int, error) {
         }
         return num, nil
 }
+
+func main() {
+        err := customErrorFunc(10)
+        if err != nil {
+            log.Fatal(err)
+        }
+}
 ```
+
+After functions are executed it is common practice to immediately check for errors to deal with them as they arise.
