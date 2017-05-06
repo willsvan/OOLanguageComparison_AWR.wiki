@@ -43,3 +43,12 @@ In this example, our type Person is considered a Speaker even without declaring 
 
 ### The "Empty Interface"
 Due to the implicit nature of interface implementation, the interface with no requirements - `interface{}` - is inherently satisfied by all types. Because of this, it can be used to handle unknown types. When using this, the programmer has to be careful to check the underlying type to avoid panics upon attempting to assert an interface{} into a type that it doesn't actually contain. 
+
+```
+var a interface{} = "hello"
+
+b, ok := a.(string)
+if ok {
+    fmt.printf(b)
+}
+```
