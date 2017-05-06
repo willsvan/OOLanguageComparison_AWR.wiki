@@ -41,7 +41,5 @@ func (p Person) Speak() {
 
 In this example, our type Person is considered a Speaker even without declaring it as such simply because it fulfills all of the requirements of the interface. 
 
-## The "Empty Interface"
-Due to the implicit nature of interface implementation, the interface with no requirements:
-```interface{}```
-is inherently satisfied by all types. Because of this, it can be used to handle unknown types. When using this, the programmer has to be careful to check the underlying type to avoid panics upon attempting to assert an interface{} into a type that it doesn't actually contain. 
+### The "Empty Interface"
+Due to the implicit nature of interface implementation, the interface with no requirements - `interface{}` - is inherently satisfied by all types. Because of this, it can be used to handle unknown types. When using this, the programmer has to be careful to check the underlying type to avoid panics upon attempting to assert an interface{} into a type that it doesn't actually contain. 
