@@ -1,4 +1,4 @@
-# In Swift 
+# Swift 
 
 Swift - Swift fully supports inheritance. Here is an example of a sub class inheriting values from its super class and printing them
 
@@ -31,7 +31,7 @@ Output: <br>
 This dog is a Labraboy <br>
 This dog is a Mini Aussie boy
 
-# In Go 
+# Go 
 
 Golang does not support inheritance. You can perform object-like composition however, which is thought to be a better idea than inheritance. 
 
