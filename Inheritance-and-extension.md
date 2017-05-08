@@ -28,7 +28,7 @@ print("\(clarko.description)")
 ```
 
 Output: <br>
-This dog is a Labraboy
+This dog is a Labraboy <br>
 This dog is a Mini Aussie boy
 
 # In Go 
@@ -70,5 +70,5 @@ func main() {
 }
 ```
 Output: <br>
-Clark
+Clark <br>
 my name is Clark and I am a Mini Aussie Boy
