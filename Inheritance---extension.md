@@ -27,7 +27,7 @@ clarko.speed = 7575
 print("\(clarko.description)")
 ```
 
-Output: 
+Output: <br>
 This dog is a Labraboy
 This dog is a Mini Aussie boy
 
@@ -69,6 +69,6 @@ func main() {
   fmt.Println(d.Bork())
 }
 ```
-Output: 
+Output: <br>
 Clark
 my name is Clark and I am a Mini Aussie Boy
