@@ -1,7 +1,7 @@
 # In Swift 
 
 To compare values in swift, you also use the == operator. This works for strings, and other comparable data types. Swift also implements the !== and === operators for determining if two object references both refer to the same object instance. 
-<br>
+<br><br>
 This is an example of string comparison, as well as using the === and !== operators. 
 ```
 class Person {
@@ -26,7 +26,7 @@ string2 == string3 //false
 # In Go 
 
 To compare values in go, you simply use the == and != operators. These will work for any data types, as long as they are comparable. For example you can not compare a boolean to a string, or other mismatched types. To compare pointer values, you dereference the pointer like you would and C, then compare the values. Otherwise you compare the addresses of the pointers. 
-<br>
+<br><br>
 Here we will set up some comparable values and evaluate them. 
 ```
 var a int = 1
