@@ -40,7 +40,8 @@ func iterator() func() int {
     }
 }
 func main() {
-```We call our iterator, assigning its return, which is the anonymous inner function. The function captures the value, which will be updated each time we call nextInt.
+```
+We call our iterator, assigning its return, which is the anonymous inner function. The function captures the value, which will be updated each time we call nextInt.
 ```
     nextInt := iterator()
     fmt.Println(nextInt()) //1 
