@@ -40,16 +40,16 @@ func iterator() func() int {
     }
 }
 func main() {
-//We call our iterator, assigning its return, which is the anonymous inner function. The function 
-//captures the value, which will be updated each time we call nextInt.
+```We call our iterator, assigning its return, which is the anonymous inner function. The function captures the value, which will be updated each time we call nextInt.
+```
     nextInt := iterator()
     fmt.Println(nextInt()) //1 
     fmt.Println(nextInt()) //2
     fmt.Println(nextInt()) //3
 
-
-//Let’s make a new function to make sure it gets a new state 
-
+```
+Let’s make a new function to make sure it gets a new state 
+```
     newInts := iterator() 
     fmt.Println(newInts()) //1
 }
