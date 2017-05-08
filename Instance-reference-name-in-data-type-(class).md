@@ -1,4 +1,4 @@
-# in Swift 
+# In Swift 
 
 Swift automatically assumes that when you refer to a property or method of an instance, that it is the current instance. This means you do not have to use self unless you are working with two names that are the same. Let’s say we have a parameter name on an instance method that matches the name of a property on the instance. This is where you would need to use self in the context of the method to avoid using the instance property. 
 
