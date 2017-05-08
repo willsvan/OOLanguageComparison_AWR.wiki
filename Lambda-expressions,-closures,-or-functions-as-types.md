@@ -26,3 +26,30 @@ anotherIterator() // 4
 anotherIterator() // 7
 anotherIterator() // 10
 ```
+# Go 
+
+Go does not have lambda expressions, but here is a similar closure example to the one above. <br><br>
+This iterator function returns a function, which closes over the variable x to form the closure. 
+
+```
+func iterator() func() int {
+    x := 0
+    return func() int {
+        x += 1
+        return x
+    }
+}
+func main() {
+We call our iterator, assigning its return, which is the anonymous inner function. The function captures the value, which will be updated each time we call nextInt.
+    nextInt := iterator()
+    fmt.Println(nextInt()) //1 
+    fmt.Println(nextInt()) //2
+    fmt.Println(nextInt()) //3
+
+
+Let’s make a new function to make sure it gets a new state 
+
+    newInts := iterator() 
+    fmt.Println(newInts()) //1
+}
+```
